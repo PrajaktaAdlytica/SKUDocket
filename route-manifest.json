@@ -5,6 +5,11 @@
     "kind": "marketing"
   },
   {
+    "route": "/team",
+    "title": "Meet the SKUDocket team",
+    "kind": "marketing"
+  },
+  {
     "route": "/products",
     "title": "Five proposed offers",
     "kind": "marketing"
